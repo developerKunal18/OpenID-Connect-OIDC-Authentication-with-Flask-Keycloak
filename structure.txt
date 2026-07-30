@@ -1,0 +1,50 @@
+🧠 Why This Is Important
+
+Traditional JWT Authentication:
+User
+  │
+  ▼
+Flask API
+  │
+JWT Created Locally
+
+OIDC Authentication:
+          User
+            │
+            ▼
+      Identity Provider
+       (Keycloak/OIDC)
+            │
+ Authentication + ID Token
+            │
+            ▼
+        Flask Application
+
+Benefits:
+✅ Single Sign-On (SSO)
+✅ Secure authentication
+✅ User profile information
+✅ Standard protocol
+✅ Enterprise-ready authentication
+
+Used By :
+Google Sign-In
+Microsoft Entra ID
+Auth0
+Okta
+Keycloak
+
+🛠 Tech Stack
+Python
+Flask
+Keycloak
+OpenID Connect (OIDC)
+OAuth 2.0
+
+📂 Project Structure
+oidc-authentication/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+└── README.md
